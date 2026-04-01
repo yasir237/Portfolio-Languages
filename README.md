@@ -4,11 +4,11 @@ Modern web projeleri için optimize edilmiş, hazır dil paketleri. İndirmek is
 
 ---
 
+[![](https://img.shields.io/badge/ARABIC-black?style=for-the-badge)](./ar-pack.json)
+
 [![](https://img.shields.io/badge/TÜRKÇE-black?style=for-the-badge)](./tr-pack.json)
 
 [![](https://img.shields.io/badge/ENGLISH-black?style=for-the-badge)](./en-pack.json)
-
-[![](https://img.shields.io/badge/ARABIC-black?style=for-the-badge)](./ar-pack.json)
 
 [![](https://img.shields.io/badge/FRENCH-black?style=for-the-badge)](./fr-pack.json)
 
