@@ -1,0 +1,367 @@
+{
+    "meta": {
+        "code": "fr",
+        "name": "Français",
+        "locale": "fr-FR",
+        "direction": "ltr",
+        "version": "1.0.0"
+    },
+    "files": {
+        "messages/blog/fr.json": {
+            "hero": {
+                "badge": "Aperçus et visions",
+                "title": "Le Blog",
+                "subtitle": "Un voyage dans la philosophie du développement web, l'art du design et l'ingénierie d'expériences numériques exceptionnelles.",
+                "sectionCategory": "Archives complètes"
+            },
+            "search": {
+                "placeholder": "Que recherchez-vous ? Articles, tags, idées...",
+                "filterButton": "Filtrer les résultats",
+                "showingResults": "Affichage des résultats",
+                "article": "Article",
+                "articles": "Articles"
+            },
+            "categories": {
+                "all": "Tout",
+                "webDevelopment": "Développement Web",
+                "programming": "Monde de la programmation",
+                "design": "Créativité et Design",
+                "aiMl": "Intelligence Artificielle",
+                "career": "Perspectives de carrière"
+            },
+            "readMore": "Lire la suite",
+            "readingTime": "minutes de lecture",
+            "backToBlog": "Retour au blog",
+            "tableOfContents": "Table des matières",
+            "relatedArticles": "Vous pourriez aussi être intéressé par",
+            "shareArticle": "Partager l'article",
+            "linkCopied": "Lien copié !",
+            "noResults": {
+                "title": "Nous n'avons pas trouvé ce que vous cherchez",
+                "description": "Peut-être que des mots-clés différents ou la réinitialisation des filtres vous aideront à trouver ce que vous voulez.",
+                "clearButton": "Recommencer"
+            }
+        },
+        "messages/certificates/fr.json": {
+            "title": "Certificats et Réalisations",
+            "subtitle": "Certifications professionnelles et parcours de formation continue",
+            "sectionCategory": "Documents académiques",
+            "certificatesCount": "Certificat",
+            "viewCertificate": "Voir le certificat",
+            "of": "/",
+            "categories": {
+                "ai": "Intelligence Artificielle",
+                "dataScience": "Science des données",
+                "cybersecurity": "Cybersécurité",
+                "php": "PHP",
+                "cloudComputing": "Cloud Computing",
+                "programming": "Programmation",
+                "devops": "DevOps",
+                "softSkills": "Compétences interpersonnelles",
+                "network": "Réseaux",
+                "effectiveCommunication": "Communication efficace",
+                "trainingTrainers": "Formation des formateurs"
+            },
+            "certificates": [
+                {
+                    "title": "Nom du certificat",
+                    "issuer": "Émetteur",
+                    "date": "Date",
+                    "category": "Catégorie",
+                    "img": "",
+                    "link": ""
+                }
+            ]
+        },
+        "messages/languages/fr.json": {
+            "title": "Langues",
+            "subtitle": "La maîtrise des langues ouvre des horizons de communication mondiale et renforce les opportunités de collaboration professionnelle interculturelle.",
+            "levels": {
+                "native": "Langue maternelle",
+                "professional": "Niveau professionnel",
+                "intermediate": "Niveau intermédiaire"
+            },
+            "sectionCategory": "Langues",
+            "languages": [
+                {
+                    "name": "Arabe",
+                    "nativeName": "اللغة العربية",
+                    "level": "native",
+                    "flag": "🇮🇶",
+                    "backward": ""
+                }
+            ]
+        },
+        "messages/projects/index/fr.json": {
+            "hero": {
+                "badge": "Portfolio",
+                "title": "Nos Projets",
+                "subtitle": "Découvrez une gamme de solutions innovantes et de travaux créatifs qui mènent au succès",
+                "sectionCategory": "Projets"
+            },
+            "search": {
+                "placeholder": "Rechercher dans les projets...",
+                "filterButton": "Filtres",
+                "showingResults": "Affichage des résultats",
+                "project": "Projet",
+                "projects": "Projets"
+            },
+            "categories": {
+                "all": "Tout",
+                "webDevelopment": "Développement Web",
+                "mobileApp": "Applications Mobiles",
+                "design": "Design",
+                "aiMl": "IA / Machine Learning",
+                "blockchain": "Blockchain"
+            },
+            "projectCard": {
+                "technologiesUsed": "Technologies utilisées"
+            },
+            "noResults": {
+                "title": "Aucun projet trouvé",
+                "description": "Veuillez réessayer avec d'autres mots-clés ou filtres",
+                "clearButton": "Effacer les filtres"
+            },
+            "featuredProjects": {
+                "title": "Projets en vedette",
+                "subtitle": "Nous présentons des solutions innovantes développées avec les dernières technologies",
+                "viewProject": "Voir le projet",
+                "sectionCategory": "Catégorie",
+                "allProjects": {
+                    "title": "Découvrez mon portfolio complet",
+                    "description": "Découvrez plus de projets innovants et de solutions techniques exceptionnelles dans divers domaines",
+                    "button": "Voir tous les projets",
+                    "stats": {
+                        "projects": "Projets",
+                        "technologies": "Technologies",
+                        "years": "Années"
+                    }
+                }
+            }
+        },
+        "messages/projects/details/fr/01-projectname.json": {},
+        "messages/resume/fr.json": {
+            "title": "Expérience et Éducation",
+            "subtitle": "Mon parcours professionnel et mes réalisations académiques",
+            "sectionCategory": "Curriculum Vitae",
+            "positionsCount": "Poste",
+            "degreesCount": "Diplôme",
+            "tabs": {
+                "experience": "Mes expériences",
+                "education": "Mon éducation"
+            },
+            "experience": [
+                {
+                    "year": "Année",
+                    "title": "Titre du poste",
+                    "company": "Entreprise, Plateforme..."
+                }
+            ],
+            "education": [
+                {
+                    "year": "Année",
+                    "title": "Spécialité/Diplôme",
+                    "company": "Université, École..."
+                }
+            ]
+        },
+        "messages/services/fr.json": {
+            "title": "Mes services",
+            "subtitle": "Je transforme les idées en expériences numériques puissantes, évolutives et conçues avec précision selon une vision durable.",
+            "sectionCategory": "Services",
+            "items": [
+                {
+                    "number": "01",
+                    "title": "Titre du service",
+                    "description": "Détails du service"
+                }
+            ]
+        },
+        "messages/skills/fr.json": {
+            "title": "Compétences et Expériences",
+            "subtitle": "Les technologies et outils que je maîtrise pour créer des solutions numériques exceptionnelles",
+            "sectionCategory": "Compétences",
+            "categoryPrefix": "Catégorie",
+            "skillsCount": "Compétence",
+            "categories": {
+                "programmingLanguages": "Langages de programmation",
+                "frameworks": "Frameworks et Bibliothèques",
+                "concepts": "Concepts et Technologies",
+                "databases": "Bases de données"
+            },
+            "skills": {
+                "programmingLanguages": [
+                    {
+                        "name": "Nom du langage"
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Nom du framework"
+                    }
+                ],
+                "concepts": [
+                    {
+                        "name": "Titre du concept"
+                    }
+                ],
+                "databases": [
+                    {
+                        "name": "Nom de la base de données"
+                    }
+                ]
+            }
+        },
+        "messages/vision/fr.json": {
+            "statements": [
+                {
+                    "text": "Déclaration",
+                    "direction": "default"
+                }
+            ]
+        },
+        "messages/volunteering/fr.json": {
+            "title": "Bénévolat",
+            "subtitle": "Contribuer au service communautaire par le leadership, la formation et la participation active à des initiatives significatives.",
+            "sectionCategory": "Service communautaire",
+            "prevButton": "Précédent",
+            "nextButton": "Suivant",
+            "allEntries": "Tous les enregistrements",
+            "volunteering": [
+                {
+                    "role": "Rôle",
+                    "organization": "Nom de l'organisation",
+                    "event": "Événement",
+                    "location": "Emplacement",
+                    "date": "Date",
+                    "description": "Détails",
+                    "image": ""
+                }
+            ]
+        },
+        "messages/fr.json": {
+            "header": {
+                "home": "Accueil",
+                "stats": "Statistiques",
+                "services": "Services",
+                "work": "Notre travail",
+                "projects": "Projets",
+                "resume": "CV",
+                "about": "À propos",
+                "skills": "Compétences",
+                "languages": "Langues",
+                "volunteering": "Bénévolat",
+                "certificates": "Certificats",
+                "blogs": "Blogs",
+                "contact": "Contactez-nous",
+                "startAProject": "Démarrer un projet",
+                "blog": "Blog",
+                "endOfDocument": "Fin de page",
+                "allRightsReserved": "Tous droits réservés"
+            },
+            "home": {
+                "hero": {
+                    "greeting": "Bonjour, je suis",
+                    "name": "Yasser",
+                    "titleLine1": "Développeur Web",
+                    "titleLine2": "Full-Stack",
+                    "description": "Je transforme les défis complexes de l'expérience utilisateur en solutions techniques claires et harmonieuses, tout en développant une infrastructure solide et fiable qui donne aux projets un impact réel et des résultats tangibles.",
+                    "downloadCV": "Télécharger le CV",
+                    "viewWork": "Voir mon travail",
+                    "follow": "Suivez-moi",
+                    "sectionCategory": "Introduction",
+                    "scroll": "Découvrir plus",
+                    "tags": [
+                        "Rapide",
+                        "Fiable",
+                        "Productif",
+                        "Discipliné"
+                    ]
+                },
+                "stats": {
+                    "title": "Nos réalisations",
+                    "subtitle": "Avant d'explorer notre travail, laissez les chiffres parler de notre impact",
+                    "yearsLabel": "Année",
+                    "yearsDesc": "d'expérience",
+                    "projectsLabel": "Projet",
+                    "projectsDesc": "réalisés avec succès",
+                    "clientsLabel": "Client",
+                    "clientsDesc": "à travers le monde",
+                    "awardsLabel": "Prix",
+                    "awardsDesc": "et reconnaissance",
+                    "trustedBy": "Approuvé par les leaders mondiaux de l'industrie",
+                    "yearsExp": "Années d'expérience",
+                    "projects": "Projets",
+                    "k": "K",
+                    "sectionLabel": "Statistiques"
+                }
+            },
+            "contact": {
+                "title": "Travaillons ensemble",
+                "subtitle": "Vous avez une idée ou un projet ? Transformons votre vision en réalité.",
+                "badge": "Contactez-moi",
+                "watermark": "Contact",
+                "sectionCategory": "Messagerie",
+                "inquiryForm": "Formulaire de demande",
+                "form": {
+                    "name": {
+                        "label": "Nom",
+                        "placeholder": "Entrez votre nom complet"
+                    },
+                    "email": {
+                        "label": "Email",
+                        "placeholder": "exemple@email.com"
+                    },
+                    "subject": {
+                        "label": "Sujet",
+                        "placeholder": "Concernant le projet"
+                    },
+                    "message": {
+                        "label": "Message",
+                        "placeholder": "Dites-m'en plus sur votre projet..."
+                    },
+                    "submit": "Envoyer le message",
+                    "sending": "Envoi en cours..."
+                },
+                "success": {
+                    "title": "Message envoyé avec succès !",
+                    "message": "Merci de nous avoir contactés, je vous répondrai dans les plus brefs délais."
+                },
+                "info": {
+                    "email": {
+                        "title": "Email"
+                    },
+                    "phone": {
+                        "title": "Téléphone"
+                    },
+                    "location": {
+                        "title": "Emplacement"
+                    }
+                },
+                "social": {
+                    "title": "Suivez-moi sur"
+                }
+            },
+            "loading": {
+                "text": "Chargement..."
+            },
+            "backToProjects": "Retour aux projets",
+            "technologiesUsed": "Technologies utilisées",
+            "projectLink": "Lien du projet",
+            "liveDemo": "Démo en direct",
+            "viewSource": "Voir la source",
+            "sourceCode": "Code source",
+            "challenges": "Défis",
+            "solutions": "Solutions",
+            "duration": "Durée",
+            "teamSize": "Taille de l'équipe",
+            "resultsImpact": "Résultats et impact",
+            "videoNotSupported": "Votre navigateur ne prend pas en charge la lecture vidéo.",
+            "client": "Client",
+            "date": "Date",
+            "technologies": "Technologies",
+            "buy": "Acheter",
+            "buynow": "Acheter maintenant"
+        }
+    }
+}

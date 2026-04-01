@@ -1,0 +1,367 @@
+{
+    "meta": {
+        "code": "tr",
+        "name": "Türkçe",
+        "locale": "tr-TR",
+        "direction": "ltr",
+        "version": "1.0.0"
+    },
+    "files": {
+        "messages/blog/tr.json": {
+            "hero": {
+                "badge": "Makaleler ve İçgörüler",
+                "title": "Blog",
+                "subtitle": "Web geliştirme, tasarım ve harika yazılımlar oluşturma sanatı üzerine düşünceler.",
+                "sectionCategory": "Tüm Makaleler"
+            },
+            "search": {
+                "placeholder": "Makaleler, konular, etiketler ara…",
+                "filterButton": "Filtrele",
+                "showingResults": "Gösteriliyor",
+                "article": "makale",
+                "articles": "makaleler"
+            },
+            "categories": {
+                "all": "Tümü",
+                "webDevelopment": "Web Geliştirme",
+                "programming": "Programlama",
+                "design": "Tasarım",
+                "aiMl": "Yapay Zeka / Makine Öğrenimi",
+                "career": "Kariyer"
+            },
+            "readMore": "Devamını Oku",
+            "readingTime": "dk okuma",
+            "backToBlog": "Bloga Dön",
+            "tableOfContents": "İçindekiler",
+            "relatedArticles": "İlgili Makaleler",
+            "shareArticle": "Paylaş",
+            "linkCopied": "Kopyalandı!",
+            "noResults": {
+                "title": "Makale bulunamadı",
+                "description": "Aramanızı değiştirmeyi veya filtreleri temizlemeyi deneyin.",
+                "clearButton": "Filtreleri Temizle"
+            }
+        },
+        "messages/certificates/tr.json": {
+            "title": "Sertifikalar ve Başarılar",
+            "subtitle": "Profesyonel sertifikalarım ve sürekli öğrenme yolculuğum",
+            "sectionCategory": "Akademik Belgeler",
+            "certificatesCount": "Sertifika",
+            "viewCertificate": "Sertifikayı Görüntüle",
+            "of": "/",
+            "categories": {
+                "ai": "Yapay Zeka",
+                "dataScience": "Veri Bilimi",
+                "cybersecurity": "Siber Güvenlik",
+                "php": "PHP",
+                "cloudComputing": "Bulut Bilişim",
+                "programming": "Programlama",
+                "devops": "DevOps",
+                "softSkills": "Kişisel Gelişim",
+                "network": "Ağ Teknolojileri",
+                "effectiveCommunication": "Etkili İletişim",
+                "trainingTrainers": "Eğitici Eğitimi"
+            },
+            "certificates": [
+                {
+                    "title": "Sertifika Adı",
+                    "issuer": "Düzenleyen Kurum",
+                    "date": "Tarih",
+                    "category": "Kategori",
+                    "img": "",
+                    "link": ""
+                }
+            ]
+        },
+        "messages/languages/tr.json": {
+            "title": "Diller",
+            "subtitle": "Dilleri iyi bilmek, küresel iletişim fırsatlarını açar ve kültürler arası profesyonel iş birliği olanaklarını güçlendirir",
+            "levels": {
+                "native": "Anadil",
+                "professional": "Profesyonel",
+                "intermediate": "Orta Seviye"
+            },
+            "sectionCategory": "Diller",
+            "languages": [
+                {
+                    "name": "Dil Adı",
+                    "nativeName": "Kendi Dilinde Adı",
+                    "level": "seviye",
+                    "flag": "🏳️",
+                    "backward": ""
+                }
+            ]
+        },
+        "messages/projects/index/tr.json": {
+            "hero": {
+                "badge": "Portföy",
+                "title": "Projelerimiz",
+                "subtitle": "Başarıyı yönlendiren yenilikçi çözümler ve yaratıcı çalışmalar portföyümüzü keşfedin",
+                "sectionCategory": "Projeler"
+            },
+            "search": {
+                "placeholder": "Projelerde ara...",
+                "filterButton": "Filtreler",
+                "showingResults": "Gösteriliyor",
+                "project": "proje",
+                "projects": "projeler"
+            },
+            "categories": {
+                "all": "Tümü",
+                "webDevelopment": "Web Geliştirme",
+                "mobileApp": "Mobil Uygulama",
+                "design": "Tasarım",
+                "aiMl": "Yapay Zeka / Makine Öğrenimi",
+                "blockchain": "Blockchain"
+            },
+            "projectCard": {
+                "technologiesUsed": "Kullanılan Teknolojiler"
+            },
+            "noResults": {
+                "title": "Proje bulunamadı",
+                "description": "Arama veya filtre kriterlerinizi yeniden deneyin",
+                "clearButton": "Filtreleri Temizle"
+            },
+            "featuredProjects": {
+                "title": "Öne Çıkan Projeler",
+                "subtitle": "Modern teknolojilerle geliştirilmiş yenilikçi çözümleri sergiliyoruz",
+                "viewProject": "Projeyi Görüntüle",
+                "sectionCategory": "Kategori",
+                "allProjects": {
+                    "title": "Tüm Portföyümü Keşfedin",
+                    "description": "Farklı teknolojiler ve alanlarda daha fazla yenilikçi proje, yaratıcı çözüm ve teknik mükemmeliyeti keşfedin",
+                    "button": "Tüm Projeleri Görüntüle",
+                    "stats": {
+                        "projects": "Projeler",
+                        "technologies": "Teknolojiler",
+                        "years": "Yıllar"
+                    }
+                }
+            }
+        },
+        "messages/projects/details/tr/01-projectname.json": {},
+        "messages/resume/tr.json": {
+            "title": "Deneyim ve Eğitim",
+            "subtitle": "Profesyonel yolculuğum ve akademik başarılarım",
+            "sectionCategory": "Özgeçmiş",
+            "positionsCount": "Pozisyon",
+            "degreesCount": "Derece",
+            "tabs": {
+                "experience": "Deneyimlerim",
+                "education": "Eğitimim"
+            },
+            "experience": [
+                {
+                    "year": "Yıl",
+                    "title": "İş Unvanı",
+                    "company": "Şirket, Platform..."
+                }
+            ],
+            "education": [
+                {
+                    "year": "Yıl",
+                    "title": "Uzmanlık/Derece",
+                    "company": "Üniversite, Okul..."
+                }
+            ]
+        },
+        "messages/services/tr.json": {
+            "title": "Kaliteli Hizmetlerim",
+            "subtitle": "Fikirleri, hassasiyetle ve uzun vadeli vizyonla inşa edilmiş güçlü, ölçeklenebilir ve güzel dijital deneyimlere dönüştürüyorum.",
+            "sectionCategory": "Hizmetler",
+            "items": [
+                {
+                    "number": "01",
+                    "title": "Hizmet Başlığı",
+                    "description": "Hizmet Detayları"
+                }
+            ]
+        },
+        "messages/skills/tr.json": {
+            "title": "Yetenekler & Uzmanlıklar",
+            "subtitle": "Olağanüstü dijital çözümler üretmek için kullandığım teknolojiler ve araçlar",
+            "sectionCategory": "Yeterlilikler",
+            "categoryPrefix": "Kategori",
+            "skillsCount": "Yetenek",
+            "categories": {
+                "programmingLanguages": "Programlama Dilleri",
+                "frameworks": "Frameworkler & Kütüphaneler",
+                "concepts": "Kavramlar & Teknikler",
+                "databases": "Veritabanları"
+            },
+            "skills": {
+                "programmingLanguages": [
+                    {
+                        "name": "Dil Adı"
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "Framework Adı"
+                    }
+                ],
+                "concepts": [
+                    {
+                        "name": "Kavram Başlığı"
+                    }
+                ],
+                "databases": [
+                    {
+                        "name": "Veritabanı Adı"
+                    }
+                ]
+            }
+        },
+        "messages/vision/tr.json": {
+            "statements": [
+                {
+                    "text": "İfade",
+                    "direction": "default"
+                }
+            ]
+        },
+        "messages/volunteering/tr.json": {
+            "title": "Gönüllü Çalışmalar",
+            "subtitle": "Liderlik, eğitim ve anlamlı girişimlere aktif katılımla topluma katkıda bulunmak.",
+            "sectionCategory": "Toplum Hizmeti",
+            "prevButton": "Önceki",
+            "nextButton": "Sonraki",
+            "allEntries": "Tüm Kayıtlar",
+            "volunteering": [
+                {
+                    "role": "Rol",
+                    "organization": "Kurum Adı",
+                    "event": "Etkinlik",
+                    "location": "Konum",
+                    "date": "Tarih",
+                    "description": "Detaylar",
+                    "image": ""
+                }
+            ]
+        },
+        "messages/tr.json": {
+            "header": {
+                "home": "Ana Sayfa",
+                "stats": "İstatistikler",
+                "services": "Hizmetler",
+                "work": "Çalışmalar",
+                "projects": "Projeler",
+                "resume": "Özgeçmiş",
+                "about": "Hakkımda",
+                "skills": "Yetenekler",
+                "languages": "Diller",
+                "volunteering": "Gönüllülük",
+                "certificates": "Sertifikalar",
+                "blogs": "Bloglar",
+                "contact": "İletişim",
+                "startAProject": "Bir Proje Başlat",
+                "blog": "Blog",
+                "endOfDocument": "Sayfa Sonu",
+                "allRightsReserved": "Tüm Hakları Saklıdır"
+            },
+            "home": {
+                "hero": {
+                    "greeting": "Merhaba, ben",
+                    "name": "Adınız",
+                    "titleLine1": "Web Geliştirici",
+                    "titleLine2": "Full-Stack",
+                    "description": "Karmaşık kullanıcı deneyimi zorluklarını net ve uyumlu çözümlere dönüştürüyor, güçlü ve güvenilir altyapılar geliştirerek deneyime gerçek bir etki ve somut sonuçlar kazandırıyorum.",
+                    "downloadCV": "CV İndir",
+                    "viewWork": "Çalışmalarımı Gör",
+                    "follow": "TAKİP ET",
+                    "sectionCategory": "Giriş",
+                    "scroll": "Daha Fazlasını Keşfet",
+                    "tags": [
+                        "Hızlı",
+                        "Güvenilir",
+                        "Üretken",
+                        "Disiplinli"
+                    ]
+                },
+                "stats": {
+                    "title": "Başarılarımız",
+                    "subtitle": "Çalışmalarımızı keşfetmeden önce, rakamlar etkimizi anlatsın",
+                    "yearsLabel": "Yıl",
+                    "yearsDesc": "Deneyim",
+                    "projectsLabel": "Proje",
+                    "projectsDesc": "Başarıyla Tamamlandı",
+                    "clientsLabel": "Müşteri",
+                    "clientsDesc": "Dünya Çapında",
+                    "awardsLabel": "Ödül",
+                    "awardsDesc": "ve Takdir",
+                    "trustedBy": "Dünya çapında sektör liderleri tarafından güvenilmektedir",
+                    "yearsExp": "Yıl Deneyim",
+                    "projects": "Proje",
+                    "k": "B",
+                    "sectionLabel": "İstatistikler"
+                }
+            },
+            "contact": {
+                "title": "Birlikte Çalışalım",
+                "subtitle": "Bir fikriniz veya projeniz mi var? Gelin birlikte çalışalım ve vizyonunuzu gerçeğe dönüştürelim.",
+                "badge": "Bana Ulaşın",
+                "watermark": "İletişim",
+                "sectionCategory": "Mesajlaşma",
+                "inquiryForm": "İletişim Formu",
+                "form": {
+                    "name": {
+                        "label": "Ad",
+                        "placeholder": "Tam adınızı girin"
+                    },
+                    "email": {
+                        "label": "E-posta",
+                        "placeholder": "ornek@eposta.com"
+                    },
+                    "subject": {
+                        "label": "Konu",
+                        "placeholder": "Proje Hakkında"
+                    },
+                    "message": {
+                        "label": "Mesaj",
+                        "placeholder": "Projeniz hakkında bana bilgi verin..."
+                    },
+                    "submit": "Mesaj Gönder",
+                    "sending": "Gönderiliyor..."
+                },
+                "success": {
+                    "title": "Mesaj Başarıyla Gönderildi!",
+                    "message": "İletişime geçtiğiniz için teşekkürler. En kısa sürede size geri döneceğim."
+                },
+                "info": {
+                    "email": {
+                        "title": "E-posta"
+                    },
+                    "phone": {
+                        "title": "Telefon"
+                    },
+                    "location": {
+                        "title": "Konum"
+                    }
+                },
+                "social": {
+                    "title": "Beni Takip Edin"
+                }
+            },
+            "loading": {
+                "text": "YÜKLENİYOR..."
+            },
+            "backToProjects": "Projelere Geri Dön",
+            "technologiesUsed": "Kullanılan Teknolojiler",
+            "projectLink": "Proje Bağlantısı",
+            "liveDemo": "Canlı Demo",
+            "viewSource": "Kaynak Göster",
+            "sourceCode": "Kaynak Kodu",
+            "challenges": "Zorluklar",
+            "solutions": "Çözümler",
+            "duration": "Süre",
+            "teamSize": "Ekip Büyüklüğü",
+            "resultsImpact": "Sonuçlar ve Etki",
+            "videoNotSupported": "Tarayıcınız video etiketini desteklemiyor.",
+            "client": "Müşteri",
+            "date": "Tarih",
+            "technologies": "Teknolojiler",
+            "buy": "Satın Al",
+            "buynow": "Şimdi Satın Al"
+        }
+    }
+}

@@ -1,0 +1,367 @@
+{
+    "meta": {
+        "code": "ar",
+        "name": "اللغة العربية",
+        "locale": "ar-SA",
+        "direction": "trl",
+        "version": "1.0.0"
+    },
+    "files": {
+        "messages/blog/ar.json": {
+            "hero": {
+                "badge": "إضاءات معرفية ورؤى",
+                "title": "المدونة",
+                "subtitle": "رحلة في فلسفة تطوير الويب، فن التصميم، وهندسة التجارب الرقمية الاستثنائية.",
+                "sectionCategory": "الأرشيف الكامل"
+            },
+            "search": {
+                "placeholder": "عن ماذا تبحث؟ مقالات، وسوم، أفكار...",
+                "filterButton": "تخصيص النتائج",
+                "showingResults": "نستعرض لك",
+                "article": "مقال",
+                "articles": "مقالات"
+            },
+            "categories": {
+                "all": "الكل",
+                "webDevelopment": "تطوير الويب",
+                "programming": "عالم البرمجة",
+                "design": "الإبداع والتصميم",
+                "aiMl": "الذكاء الاصطناعي",
+                "career": "آفاق مهنية"
+            },
+            "readMore": "استكشف القصة",
+            "readingTime": "دقائق من القراءة",
+            "backToBlog": "العودة للمدونة",
+            "tableOfContents": "محتويات المقال",
+            "relatedArticles": "قد يثير اهتمامك أيضاً",
+            "shareArticle": "أنشر المعرفة",
+            "linkCopied": "تم نسخ الرابط!",
+            "noResults": {
+                "title": "لم نعثر على ما تبحث عنه",
+                "description": "ربما كلمات بحث مختلفة أو إعادة ضبط الفلاتر ستوصلك لما تريد.",
+                "clearButton": "البدء من جديد"
+            }
+        },
+        "messages/certificates/ar.json": {
+            "title": "الشهادات والإنجازات",
+            "subtitle": "الشهادات المهنية ومسيرة التعلم المستمر",
+            "sectionCategory": "الوثائق الأكاديمية",
+            "certificatesCount": "شهادة",
+            "viewCertificate": "عرض الشهادة",
+            "of": "/",
+            "categories": {
+                "ai": "الذكاء الاصطناعي",
+                "dataScience": "علوم البيانات",
+                "cybersecurity": "الأمن السيبراني",
+                "php": "PHP",
+                "cloudComputing": "الحوسبة السحابية",
+                "programming": "البرمجة",
+                "devops": "DevOps",
+                "softSkills": "المهارات الناعمة",
+                "network": "الشبكات",
+                "effectiveCommunication": "التواصل الفعال",
+                "trainingTrainers": "تدريب المدربين"
+            },
+            "certificates": [
+                {
+                    "title": "اسم الشهادة",
+                    "issuer": "الجهة المانحة",
+                    "date": "التاريخ",
+                    "category": "النوع",
+                    "img": "",
+                    "link": ""
+                }
+            ]
+        },
+        "messages/languages/ar.json": {
+            "title": "اللغات",
+            "subtitle": "إتقان اللغات يفتح آفاق التواصل العالمي ويعزز فرص التعاون المهني العابر للثقافات",
+            "levels": {
+                "native": "اللغة الأم",
+                "professional": "مستوى احترافي",
+                "intermediate": "مستوى متوسط"
+            },
+            "sectionCategory": "اللغات",
+            "languages": [
+                {
+                    "name": "اللغة العربية",
+                    "nativeName": "اللغة العربية",
+                    "level": "native",
+                    "flag": "🇮🇶",
+                    "backward": ""
+                }
+            ]
+        },
+        "messages/projects/index/ar.json": {
+            "hero": {
+                "badge": "معرض الأعمال",
+                "title": "مشاريعنا",
+                "subtitle": "استكشف مجموعة من الحلول الابتكارية والأعمال الإبداعية التي تقود النجاح",
+                "sectionCategory": "المشاريع"
+            },
+            "search": {
+                "placeholder": "البحث في المشاريع...",
+                "filterButton": "الفلاتر",
+                "showingResults": "عرض نتائج",
+                "project": "مشروع",
+                "projects": "مشاريع"
+            },
+            "categories": {
+                "all": "الكل",
+                "webDevelopment": "تطوير الويب",
+                "mobileApp": "تطبيقات الجوال",
+                "design": "التصميم",
+                "aiMl": "الذكاء الاصطناعي / تعلم الآلة",
+                "blockchain": "بلوكشين"
+            },
+            "projectCard": {
+                "technologiesUsed": "التقنيات المستخدمة"
+            },
+            "noResults": {
+                "title": "لم يتم العثور على مشاريع",
+                "description": "يرجى المحاولة مجدداً بكلمات بحث أو فلاتر أخرى",
+                "clearButton": "مسح الفلاتر"
+            },
+            "featuredProjects": {
+                "title": "مشاريع مختارة",
+                "subtitle": "نستعرض حلولاً مبتكرة تم تطويرها بأحدث التقنيات",
+                "viewProject": "عرض المشروع",
+                "sectionCategory": "الفئة",
+                "allProjects": {
+                    "title": "استكشف معرض أعمالي الكامل",
+                    "description": "اكتشف المزيد من المشاريع المبتكرة والحلول التقنية المتميزة في مختلف المجالات",
+                    "button": "عرض كافة المشاريع",
+                    "stats": {
+                        "projects": "مشاريع",
+                        "technologies": "تقنيات",
+                        "years": "سنوات"
+                    }
+                }
+            }
+        },
+        "messages/projects/details/ar/01-projectname.json": {},
+        "messages/resume/ar.json": {
+            "title": "الخبرة والتعليم",
+            "subtitle": "مسيرتي المهنية وإنجازاتي الأكاديمية",
+            "sectionCategory": "السيرة الذاتية",
+            "positionsCount": "وظيفة",
+            "degreesCount": "درجة علمية",
+            "tabs": {
+                "experience": "خبراتي",
+                "education": "تعليمي"
+            },
+            "experience": [
+                {
+                    "year": "السنة",
+                    "title": "المسمى الوظيفي",
+                    "company": "الشركة، المنصة..."
+                }
+            ],
+            "education": [
+                {
+                    "year": "السنة",
+                    "title": "التخصص/الدرجة",
+                    "company": "الجامعة، المدرسة..."
+                }
+            ]
+        },
+        "messages/services/ar.json": {
+            "title": "خدماتي",
+            "subtitle": "أحول الأفكار إلى تجارب رقمية قوية، قابلة للتوسع، ومصممة بدقة وفق رؤية مستدامة.",
+            "sectionCategory": "الخدمات",
+            "items": [
+                {
+                    "number": "01",
+                    "title": "عنوان الخدمة",
+                    "description": "تفاصيل الخدمة"
+                }
+            ]
+        },
+        "messages/skills/ar.json": {
+            "title": "المهارات والخبرات",
+            "subtitle": "التقنيات والأدوات التي أتقنها لبناء حلول رقمية استثنائية",
+            "sectionCategory": "الكفاءات",
+            "categoryPrefix": "الفئة",
+            "skillsCount": "مهارة",
+            "categories": {
+                "programmingLanguages": "لغات البرمجة",
+                "frameworks": "إطارات العمل والمكتبات",
+                "concepts": "المفاهيم والتقنيات",
+                "databases": "قواعد البيانات"
+            },
+            "skills": {
+                "programmingLanguages": [
+                    {
+                        "name": "اسم اللغة"
+                    }
+                ],
+                "frameworks": [
+                    {
+                        "name": "اسم إطار العمل"
+                    }
+                ],
+                "concepts": [
+                    {
+                        "name": "عنوان المفهوم"
+                    }
+                ],
+                "databases": [
+                    {
+                        "name": "اسم قاعدة البيانات"
+                    }
+                ]
+            }
+        },
+        "messages/vision/ar.json": {
+            "statements": [
+                {
+                    "text": "العبارة",
+                    "direction": "default"
+                }
+            ]
+        },
+        "messages/volunteering/ar.json": {
+            "title": "الأعمال التطوعية",
+            "subtitle": "المساهمة في خدمة المجتمع من خلال القيادة، والتدريب، والمشاركة الفعالة في المبادرات الهادفة.",
+            "sectionCategory": "الخدمة المجتمعية",
+            "prevButton": "السابق",
+            "nextButton": "التالي",
+            "allEntries": "كافة السجلات",
+            "volunteering": [
+                {
+                    "role": "الدور",
+                    "organization": "اسم المنظمة",
+                    "event": "الفعالية",
+                    "location": "الموقع",
+                    "date": "التاريخ",
+                    "description": "التفاصيل",
+                    "image": ""
+                }
+            ]
+        },
+        "messages/ar.json": {
+            "header": {
+                "home": " الرئيسية",
+                "stats": "الإحصائيات",
+                "services": "الخدمات",
+                "work": "أعمالنا",
+                "projects": "المشاريع",
+                "resume": "السيرة الذاتية",
+                "about": "عني",
+                "skills": "المهارات",
+                "languages": "اللغات",
+                "volunteering": "التطوع",
+                "certificates": "الشهادات",
+                "blogs": "مقالات",
+                "contact": "اتصل بنا",
+                "startAProject": "ابدأ مشروعك",
+                "blog": "المدونة",
+                "endOfDocument": "نهاية الصفحة",
+                "allRightsReserved": "جميع الحقوق محفوظة"
+            },
+            "home": {
+                "hero": {
+                    "greeting": "مرحباً، أنا",
+                    "name": "ياسر",
+                    "titleLine1": "مطور ويب",
+                    "titleLine2": "Full-Stack",
+                    "description": "أحول تحديات تجربة المستخدم المعقدة إلى حلول تقنية واضحة ومنسجمة، مع تطوير بنية تحتية قوية وموثوقة تمنح المشاريع أثراً حقيقياً ونتائج ملموسة.",
+                    "downloadCV": "تحميل السيرة الذاتية",
+                    "viewWork": "مشاهدة أعمالي",
+                    "follow": "تابعني",
+                    "sectionCategory": "المقدمة",
+                    "scroll": "اكتشف المزيد",
+                    "tags": [
+                        "سريع",
+                        "موثوق",
+                        "منتج",
+                        "منضبط"
+                    ]
+                },
+                "stats": {
+                    "title": "إنجازاتنا",
+                    "subtitle": "قبل استكشاف أعمالنا، دع الأرقام تتحدث عن أثرنا",
+                    "yearsLabel": "سنة",
+                    "yearsDesc": "خبرة",
+                    "projectsLabel": "مشروع",
+                    "projectsDesc": "تم إنجازه بنجاح",
+                    "clientsLabel": "عميل",
+                    "clientsDesc": "حول العالم",
+                    "awardsLabel": "جائزة",
+                    "awardsDesc": "وتقدير",
+                    "trustedBy": "موثوق من قبل قادة الصناعة عالمياً",
+                    "yearsExp": "سنة خبرة",
+                    "projects": "مشروع",
+                    "k": "ألف",
+                    "sectionLabel": "الإحصائيات"
+                }
+            },
+            "contact": {
+                "title": "لنعمل معاً",
+                "subtitle": "لديك فكرة أو مشروع؟ لنحول رؤيتك إلى واقع ملموس.",
+                "badge": "تواصل معي",
+                "watermark": "اتصال",
+                "sectionCategory": "المراسلة",
+                "inquiryForm": "نموذج الاستفسار",
+                "form": {
+                    "name": {
+                        "label": "الاسم",
+                        "placeholder": "أدخل اسمك الكامل"
+                    },
+                    "email": {
+                        "label": "البريد الإلكتروني",
+                        "placeholder": "example@email.com"
+                    },
+                    "subject": {
+                        "label": "الموضوع",
+                        "placeholder": "بخصوص المشروع"
+                    },
+                    "message": {
+                        "label": "الرسالة",
+                        "placeholder": "أخبرني المزيد عن مشروعك..."
+                    },
+                    "submit": "إرسال الرسالة",
+                    "sending": "جاري الإرسال..."
+                },
+                "success": {
+                    "title": "تم إرسال الرسالة بنجاح!",
+                    "message": "شكراً لتواصلك، سأقوم بالرد عليك في أقرب وقت ممكن."
+                },
+                "info": {
+                    "email": {
+                        "title": "البريد الإلكتروني"
+                    },
+                    "phone": {
+                        "title": "الهاتف"
+                    },
+                    "location": {
+                        "title": "الموقع"
+                    }
+                },
+                "social": {
+                    "title": "تابعني على"
+                }
+            },
+            "loading": {
+                "text": "جاري التحميل"
+            },
+            "backToProjects": "العودة للمشاريع",
+            "technologiesUsed": "التقنيات المستخدمة",
+            "projectLink": "رابط المشروع",
+            "liveDemo": "عرض حي",
+            "viewSource": "عرض المصدر",
+            "sourceCode": "كود المصدر",
+            "challenges": "التحديات",
+            "solutions": "الحلول",
+            "duration": "المدة",
+            "teamSize": "حجم الفريق",
+            "resultsImpact": "النتائج والأثر",
+            "videoNotSupported": "متصفحك لا يدعم تشغيل الفيديو.",
+            "client": "العميل",
+            "date": "التاريخ",
+            "technologies": "التقنيات",
+            "buy": "شراء",
+            "buynow": "اشتري الآن"
+        }
+    }
+}
